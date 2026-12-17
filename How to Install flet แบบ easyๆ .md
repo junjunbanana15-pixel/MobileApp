@@ -1,17 +1,16 @@
-# MobileApp
-#ขั้นตอนการติดตั้ง flet โดยไม่หนักเครื่อง ทำในโน๊ตบุ๊คได้
+# MobileApp ขั้นตอนการติดตั้ง flet โดยไม่หนักเครื่อง ทำในโน๊ตบุ๊คได้
 
 Code
-python -m pip install flet 
-#ใส่เข้าไปใน Terminal Command Promtp หรืออะไรก็ได้ัมนก็เชื่อมกันหมด แล้วรอ
+# python -m pip install flet 
+ใส่เข้าไปใน Terminal Command Promtp หรืออะไรก็ได้ัมนก็เชื่อมกันหมด แล้วรอ
 
-python main.py
-#ตัวทดสอบรัน ไม่จำเป็นก็ได้แล้วแต่
+# python main.py
+ตัวทดสอบรัน ไม่จำเป็นก็ได้แล้วแต่
 
-python -m pip show flet
+# python -m pip show flet
 #สำหรับเช็คว่า เราได้ติดตั้งมั้ย
 
-python -m pip uninstall -y flet
-#อันนี้ถ้าใช้เสร็จไม่มีความจำเป็นก็ใช้อันนี้ลบ
+# python -m pip uninstall -y flet
+อันนี้ถ้าใช้เสร็จไม่มีความจำเป็นก็ใช้อันนี้ลบ
 
 มีแค่นี้แหล่ะ ไม่ต้องเอาอะไรเยอะเพราะมันก็รันได้ถ้าไปทำใน Lap เดี๋ยว Boom! เอา มีเท่านี้แหล่ะ
